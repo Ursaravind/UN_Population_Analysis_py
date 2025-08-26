@@ -13,9 +13,10 @@ def plot(population_data, asian_countries, years, path=""):
         x_positions = [pos + i * bar_width for pos in year_positions]
         plt.bar(x_positions, population, bar_width, label=country)
 
-    plt.title("Population of Asian Countries (2004-2014)", fontweight="bold")
+    plt.title("Population of Asian Countries (2004-2014)", fontweight="bold",loc='left')
     plt.xlabel("Years")
     plt.ylabel("Population")
+    
     plt.savefig(path)
     group_center = (num_of_countries / 2 - 0.5) * bar_width
     plt.xticks([pos + group_center for pos in year_positions], years, rotation=45)
